@@ -11,6 +11,20 @@ I'm a student developer from Lucknow, India (BBDU, class of 2028). I spent aroun
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Ansh191124/Atlas">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/atlas-dark.svg">
+          <img src="assets/atlas-light.svg" alt="ATLAS: an SQL or NoSQL write goes to the leader, which copies it to the replicas, and it is saved once a majority has it" width="100%">
+        </picture>
+      </a>
+      <h3>ATLAS: my own distributed SQL and NoSQL database</h3>
+      <p>A database built from scratch, with SQL tables, JSON documents and a key-value store on one engine. Data is split into shards and copied to several nodes with Raft, so it keeps working when a node goes down. Comes with a web console for tables, queries and documents.</p>
+      <p><b>Built with</b> Rust, Raft, LSM storage, Svelte, TypeScript and Docker</p>
+      <p><a href="https://atlas-gyrl.onrender.com/#/home">Live console</a> (password on request) · <a href="https://github.com/Ansh191124/Atlas">Code</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Ansh191124/CampusGuard">
         <picture>
