@@ -25,6 +25,20 @@ I'm a student developer from Lucknow, India (BBDU, class of 2028). I spent aroun
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Ansh191124/Aegis">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/aegis-dark.svg">
+          <img src="assets/aegis-light.svg" alt="AEGIS: when a railway line closes, it compares three fixes, checks that the best one is safe, and trains take the new route" width="100%">
+        </picture>
+      </a>
+      <h3>AEGIS: a digital twin of a railway network</h3>
+      <p>A live simulation of India's main railway corridors. When a line closes, it compares three recovery plans, checks each one for safety and explains why every late train is late. A research project with a generated timetable, not connected to real trains.</p>
+      <p><b>Built with</b> Python, FastAPI, WebSockets, OR-Tools, scikit-learn, MapLibre, PixiJS and React Flow</p>
+      <p><a href="https://github.com/Ansh191124/Aegis">Code</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Ansh191124/CampusGuard">
         <picture>
